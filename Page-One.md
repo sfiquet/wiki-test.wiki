@@ -1,5 +1,5 @@
 Hello this is page one
 
-[Home](/)
+[Home](.)
 
 [Page Two](Page-Two)
