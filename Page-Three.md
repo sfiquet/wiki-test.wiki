@@ -6,7 +6,7 @@ Woot! Page Three!
 
 [Page 2][page-2]
 
-[Page-4][page-4]
+[Page 4][page-4]
 
 [home]: .
 [page-1]: Page-One
